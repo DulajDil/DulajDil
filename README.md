@@ -16,7 +16,7 @@
 
 ---
 
-I build integrations and the cloud systems behind them. At work that means a serverless integration platform on AWS: connecting HR and payroll systems with event-driven syncs that recover from failures, plus the React and Vue dashboards that sit on top. Outside work I build my own AWS projects and film car projects for YouTube.
+I build integrations and the cloud systems behind them. At work that means a serverless integration platform on AWS: connecting HR and payroll systems with event-driven syncs that recover from failures, plus the React and Vue dashboards that sit on top. Outside work I build my own AWS projects and stream games on YouTube.
 
 ### Featured projects
 
