@@ -1,43 +1,48 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+<h1 align="center">Hi, I'm Dulaj 👋</h1>
 
-###
+<p align="center">
+  <b>Full-stack software engineer · Brisbane, Australia</b><br>
+  TypeScript · Node.js · React · AWS serverless · system integrations
+</p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/dulajappuhamy/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn" />
   </a>
-
   <a href="https://www.youtube.com/@dulagaming47" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo" />
+    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="YouTube" />
   </a>
 </div>
 
-###
+---
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=DulajDil.DulajDil&"  />
-</div>
+I build integrations and the cloud systems behind them. At work that means a serverless integration platform on AWS: connecting HR and payroll systems with event-driven syncs that recover from failures, plus the React and Vue dashboards that sit on top. Outside work I build my own AWS projects and film car projects for YouTube.
 
-###
+### Featured projects
 
-<br clear="both">
+| Project | What it is | Built with |
+| - | - | - |
+| [motivational-reel-pipeline](https://github.com/DulajDil/motivational-reel-pipeline) | Serverless pipeline that writes, illustrates, renders, schedules and publishes Reels to Instagram and Facebook. Idempotent, retry-safe, dry-run by default, 133 tests. | TypeScript, AWS CDK, Step Functions, Lambda, FFmpeg, Bedrock |
+| [claude-skills-manager](https://github.com/DulajDil/claude-skills-manager) | Local web app for creating, browsing and installing Claude Code skills, with the 18 skills I use day to day. | TypeScript, React, Express |
+| [AWS_CDK_AccessKeys_Automation](https://github.com/DulajDil/AWS_CDK_AccessKeys_Automation) | Automated IAM access-key rotation, deactivation and clean-up for an AWS account. | AWS CDK, Lambda, EventBridge, Secrets Manager, SES |
 
-<h1 align="center">Hey there 👋</h1>
+### What I work with
 
-<p align="left">
-- 🔭 I'm currently working as a Full Stack Software Developer<br>
-- ⚡ In my free time I enjoy building apps, exploring new tech and car projects in youtube and working on personal projects
-</p>
+- **Languages:** TypeScript, JavaScript, Python
+- **Frontend:** React, Vue.js, React Native
+- **Backend:** Node.js, REST APIs, OAuth2 / JWT
+- **AWS:** Lambda, API Gateway, Step Functions, EventBridge, DynamoDB, S3, Cognito, CDK
+- **AI:** Amazon Bedrock, OpenAI, RAG
 
+### Right now
 
-###
+- Getting into open source, starting with projects in the Node.js and AWS ecosystems
+- Going deeper on Node.js internals and distributed-system design
+
+---
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DulajDil/DulajDil/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DulajDil/DulajDil/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/DulajDil/DulajDil/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/DulajDil/DulajDil/output/pacman-contribution-graph.svg">
 </picture>
-
-###
