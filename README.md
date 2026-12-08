@@ -23,7 +23,7 @@ I build integrations and the cloud systems behind them. At work that means a ser
 | Project | What it is | Built with |
 | - | - | - |
 | [motivational-reel-pipeline](https://github.com/DulajDil/motivational-reel-pipeline) | Serverless pipeline that writes, illustrates, renders, schedules and publishes Reels to Instagram and Facebook. Idempotent, retry-safe, dry-run by default, 133 tests. | TypeScript, AWS CDK, Step Functions, Lambda, FFmpeg, Bedrock |
-| [claude-skills-manager](https://github.com/DulajDil/claude-skills-manager) | Local web app for creating, browsing and installing Claude Code skills, with the 18 skills I use day to day. | TypeScript, React, Express |
+| [Skill Studio](https://github.com/DulajDil/claude-skill-studio) | Local web app for creating, browsing and installing Claude Code skills, with the 18 skills I use day to day. | TypeScript, React, Express |
 | [AWS_CDK_AccessKeys_Automation](https://github.com/DulajDil/AWS_CDK_AccessKeys_Automation) | Automated IAM access-key rotation, deactivation and clean-up for an AWS account. | AWS CDK, Lambda, EventBridge, Secrets Manager, SES |
 
 ### What I work with
