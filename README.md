@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full-stack software engineer · Brisbane, Australia</b><br>
-  TypeScript · Node.js · React · AWS serverless · system integrations
+  TypeScript · React · Node.js · AWS serverless
 </p>
 
 <div align="center">
@@ -19,7 +19,7 @@
 
 ---
 
-I build integrations and the cloud systems behind them. At work that means a serverless integration platform on AWS: connecting HR and payroll systems with event-driven syncs that recover from failures, plus the React and Vue dashboards that sit on top. Outside work I build my own AWS projects and stream games on YouTube.
+I build web apps and the systems behind them: React and Vue front ends, TypeScript and Node.js APIs, and serverless backends on AWS. At work that includes integrations between HR and payroll systems and the dashboards teams use to run them. Outside work I build my own AWS projects and stream games on YouTube.
 
 ### Featured projects
 
